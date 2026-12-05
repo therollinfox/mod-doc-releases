@@ -1,13 +1,19 @@
 # The Mod Desk
 
-Official downloads for The Mod Desk, owned by Gerald Fox (therollinfox), New York, USA.
+Free Windows x64 modding workspace, owned by Gerald Fox (therollinfox), New York, USA.
 
-The Mod Desk is free to use under its included proprietary licence. Unauthorised redistribution, rehosting and sale of the proprietary application are prohibited. Share this official download link instead. Third-party software retains its own licence rights.
+**[Download The Mod Desk 2026.12.05.1 installer](https://github.com/therollinfox/the-mod-desk-releases/releases/download/v2026.12.05.1/The-Mod-Desk-Setup-2026.12.05.1-x64.exe)**
 
-This repository contains release documentation, installers, signed update metadata, legal notices and required third-party source materials. The proprietary application source remains private.
+[Release notes](https://github.com/therollinfox/the-mod-desk-releases/releases/tag/v2026.12.05.1) · [Licence, privacy and third-party notices](https://github.com/therollinfox/the-mod-desk-releases/releases/download/v2026.12.05.1/The-Mod-Desk-Legal-2026.12.05.1.zip)
 
-Current build: 2026.12.05.1. Release preparation is in progress; unpublished drafts are visible only to repository maintainers until the remaining licensing/source checks are complete.
+This free development build includes integrated mod checks, reviewed repair proposals, automatic repair batches, preview memory controls and update indicators. Keep independent backups and test repaired mods in-game. Full editor parity and every diagnostic repair are not complete. The installer is not Microsoft Authenticode signed.
 
-Support and licensing: therollinfox@gmail.com
+The Mod Desk is free to use under its included proprietary licence. Unauthorised redistribution, rehosting and sale of the proprietary application are prohibited. Share this official download page instead. Third-party licence rights remain intact, including the included library source/replacement offer.
+
+The proprietary application source remains private. GitHub's automatically generated source archives for this download repository contain its public download documentation, not the application source.
+
+The in-app update feed is [studio.json](https://github.com/therollinfox/the-mod-desk-releases/releases/latest/download/studio.json). Metadata is signed with the existing application update key. Installer size and SHA-256 are verified by the updater. Earlier download repository addresses redirect here.
+
+Support, permissions and library-source requests: therollinfox@gmail.com
 
 Independent software; not affiliated with or endorsed by GIANTS Software. Other marks belong to their respective owners.
