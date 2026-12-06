@@ -2,11 +2,11 @@
 
 Free Windows x64 modding workspace, owned by Gerald Fox (therollinfox), New York, USA.
 
-**[Download The Mod Desk 2026.12.05.4 installer](https://github.com/therollinfox/the-mod-desk-releases/releases/download/v2026.12.05.4/The-Mod-Desk-Setup-2026.12.05.4-x64.exe)**
+**[Download The Mod Desk v0.9.0 installer](https://github.com/therollinfox/the-mod-desk-releases/releases/download/v0.9.0/The-Mod-Desk-Setup-v0.9.0-x64.exe)**
 
-[Release notes](https://github.com/therollinfox/the-mod-desk-releases/releases/tag/v2026.12.05.4) · [Licence, privacy and third-party notices](https://github.com/therollinfox/the-mod-desk-releases/releases/download/v2026.12.05.4/The-Mod-Desk-Legal-2026.12.05.4.zip)
+[Release notes](https://github.com/therollinfox/the-mod-desk-releases/releases/tag/v0.9.0) · [Licence, privacy and third-party notices](https://github.com/therollinfox/the-mod-desk-releases/releases/download/v0.9.0/The-Mod-Desk-Legal-v0.9.0.zip)
 
-This free development build includes integrated mod checks, reviewed repair proposals, automatic repair batches, preview memory controls, GARE coverage auditing, verified source-art cleanup and automatic update notifications while open. Keep independent backups and test repaired mods in-game. Full editor parity and every diagnostic repair are not complete. The installer is not Microsoft Authenticode signed.
+This free development build includes integrated mod checks, reviewed repair proposals, automatic repair batches, preview memory controls, GARE coverage auditing, verified source-art cleanup, 500 m unknown clip-distance proposals, guarded unused-component quarantine, exact installed shader-copy relinking and automatic update notifications while open. Keep independent backups and test repaired mods in-game. Full editor parity and every diagnostic repair are not complete. The installer is not Microsoft Authenticode signed.
 
 The Mod Desk is free to use under its included proprietary licence. Unauthorised redistribution, rehosting and sale of the proprietary application are prohibited. Share this official download page instead. Third-party licence rights remain intact, including the included library source/replacement offer.
 
